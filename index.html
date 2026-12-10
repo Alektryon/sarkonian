@@ -116,7 +116,7 @@ dd{margin:0;color:var(--pale)}
       </fieldset>
       <fieldset>
         <legend>[ ENTITY ]</legend>
-        <div id="ent"><p class="idle">No Zone active. The mesh is silent.</p></div>
+        <div id="ent"><p class="idle">Tohu Bohu<br><br>Nothing comes out of the black snow</p></div>
       </fieldset>
     </div>
   </div>
@@ -219,7 +219,7 @@ function render(){
 
   let h;
   if (zs.length === 0) {
-    h = `<p class="idle">No Zone active. The mesh is silent.</p>`;
+    h = `<p class="idle">Tohu Bohu<br><br>Nothing comes out of the black snow</p>`;
   } else if (zs.length === 1) {
     const z = zs[0];
     h = `<p class="kind">&gt; ZONE</p>
@@ -241,6 +241,9 @@ function render(){
         <dt>Type</dt><dd>${esc(d.description)}</dd>
       </dl>
       ${d.door ? `<div class="door"><span>Door</span>${esc(d.door)}</div>` : ""}`;
+  } else if (zs.length === 10) {
+    h = `<p class="kind">NOMO</p>
+		<p class="desc">Polymorphic sea-beast deity of the Nma</p>`;
   } else {
     h = `<p class="kind">&gt; IMPULSE-ENTITY</p>
       <dl>
